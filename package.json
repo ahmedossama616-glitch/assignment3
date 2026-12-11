@@ -1,0 +1,12 @@
+{
+  "name": "assignment3",
+  "version": "1.0.0",
+  "description": "Route Assignment 3 - Express CRUD with fs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
